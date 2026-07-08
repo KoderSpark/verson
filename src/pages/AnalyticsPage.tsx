@@ -5,7 +5,7 @@ import {
   XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer
 } from 'recharts';
 import { KPICard } from '../components/UIComponents';
-import { Building2, Globe, TrendingUp, DollarSign, Activity } from 'lucide-react';
+import { Building2, Globe, DollarSign, Activity } from 'lucide-react';
 
 const countryData = [
   { country: 'USA', companies: 1240 },

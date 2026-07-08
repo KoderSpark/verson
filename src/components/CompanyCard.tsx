@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, Star, TrendingUp, MapPin, CheckCircle2, Bookmark, Share2, ArrowRight } from 'lucide-react';
+import { Star, MapPin, CheckCircle2, Bookmark, Share2, ArrowRight } from 'lucide-react';
 import type { Company } from '../data/companies';
 import { useTheme } from '../context/ThemeContext';
 

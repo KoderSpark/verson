@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
-  Building2, Search, Sun, Moon, Menu, X, Zap, ChevronDown,
+  Building2, Search, Sun, Moon, Menu, X,
   BarChart3, Compass, GitCompare, Home, Globe
 } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';

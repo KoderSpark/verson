@@ -2,8 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { Link, useNavigate } from 'react-router-dom';
 import {
-  Search, ArrowRight, TrendingUp, Globe,
-  Building2, Zap, BarChart3, ChevronRight, CornerDownRight, History,
+  Search, ChevronRight, CornerDownRight, History,
   ClipboardList, UserCheck
 } from 'lucide-react';
 import { companies, industries, stats } from '../data/companies';

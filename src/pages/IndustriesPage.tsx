@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, TrendingUp, Building2, ChevronRight } from 'lucide-react';
+import { ArrowLeft, TrendingUp, Building2 } from 'lucide-react';
 import { industries } from '../data/companies';
 import { companies } from '../data/companies';
 import IndustryCard from '../components/IndustryCard';
